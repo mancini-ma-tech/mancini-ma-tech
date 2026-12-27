@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="assets/underground.svg" alt="UNDERGROUND — Developer, Linux, Open Source, Project Genesis" width="100%"/>
+![UNDERGROUND — Developer, Linux, Open Source, Project Genesis](https://raw.githubusercontent.com/mancini-ma-tech/mancini-ma-tech/main/assets/underground.svg)
 
-[![Linux](https://img.shields.io/badge/Linux-111118?style=for-the-badge&logo=linux&logoColor=A78BFA)](https://www.kernel.org/)
-[![Open Source](https://img.shields.io/badge/Open_Source-111118?style=for-the-badge&logo=github&logoColor=A78BFA)](https://github.com/mancini-ma-tech)
-[![Genesis](https://img.shields.io/badge/Project_Genesis-7C3AED?style=for-the-badge)](https://github.com/mancini-ma-tech/ARIA-OS)
+![Linux · Open Source · Project Genesis](https://raw.githubusercontent.com/mancini-ma-tech/mancini-ma-tech/main/assets/technology.svg)
 
 </div>
 
@@ -20,9 +18,7 @@ I'm Massimiliano, an independent developer exploring Linux, open-source software
 
 A personal Linux distribution project built around Debian, KDE Plasma and the Underground identity. Exploring live systems, installation, packaging, automation and desktop integration.
 
-[![Repository](https://img.shields.io/badge/Explore_Repository-7C3AED?style=for-the-badge&logo=github)](https://github.com/mancini-ma-tech/ARIA-OS)
-[![Releases](https://img.shields.io/badge/Releases-18181B?style=for-the-badge)](https://github.com/mancini-ma-tech/ARIA-OS/releases)
-[![Actions](https://img.shields.io/badge/CI%2FCD-18181B?style=for-the-badge&logo=githubactions&logoColor=A78BFA)](https://github.com/mancini-ma-tech/ARIA-OS/actions)
+**[Repository](https://github.com/mancini-ma-tech/ARIA-OS) · [Releases](https://github.com/mancini-ma-tech/ARIA-OS/releases) · [CI/CD](https://github.com/mancini-ma-tech/ARIA-OS/actions)**
 
 ## 03 / Technology
 
@@ -37,8 +33,7 @@ A personal Linux distribution project built around Debian, KDE Plasma and the Un
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mancini-ma-tech&amp;show_icons=true&amp;hide_border=true&amp;bg_color=101018&amp;title_color=a78bfa&amp;icon_color=a78bfa&amp;text_color=e4e4e7" alt="GitHub statistics" width="48%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mancini-ma-tech&amp;layout=compact&amp;hide_border=true&amp;bg_color=101018&amp;title_color=a78bfa&amp;text_color=e4e4e7" alt="Repository language statistics" width="40%"/>
+Explore my public contributions and development activity directly on GitHub.
 
 [Contribution activity](https://github.com/mancini-ma-tech?tab=overview) · [All repositories](https://github.com/mancini-ma-tech?tab=repositories)
 
